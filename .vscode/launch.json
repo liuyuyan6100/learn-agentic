@@ -1,0 +1,70 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Step 01：前后对照演示（免 API Key）",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/steps/step01_minimal_loop.py",
+      "args": ["--mode", "compare"],
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "env": {
+        "PYTHONUTF8": "1"
+      }
+    },
+    {
+      "name": "Step 01：40 行核心循环单步调试（离线）",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/steps/step01_minimal_loop.py",
+      "args": ["--mode", "offline"],
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "env": {
+        "PYTHONUTF8": "1"
+      }
+    },
+    {
+      "name": "Step 01：接入真实模型运行（读 .env）",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/steps/step01_minimal_loop.py",
+      "args": [
+        "--mode",
+        "live",
+        "--task",
+        "先列出工作区文件，读取 sample_note.md，然后把核心原则总结写入 step01_summary.md"
+      ],
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "env": {
+        "PYTHONUTF8": "1"
+      }
+    },
+    {
+      "name": "模块化内核：离线闭环演示（my-agent）",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "my_agent.cli",
+      "args": ["--offline-demo"],
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "env": {
+        "PYTHONUTF8": "1"
+      }
+    },
+    {
+      "name": "运行全部单元测试（pytest）",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "pytest",
+      "args": ["-v"],
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "env": {
+        "PYTHONUTF8": "1"
+      }
+    }
+  ]
+}

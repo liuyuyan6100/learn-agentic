@@ -4,6 +4,7 @@ __pycache__/
 .pytest_cache/
 .env
 runs/
+workspace/step01_summary.md
 dist/
 *.egg-info/
 .DS_Store
