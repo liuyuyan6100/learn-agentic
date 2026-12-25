@@ -5,6 +5,7 @@ __pycache__/
 .env
 runs/
 workspace/step01_summary.md
+workspace/summary.md
 dist/
 *.egg-info/
 .DS_Store
