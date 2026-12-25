@@ -73,7 +73,7 @@ learn-agentic/
 │   ├── tools/                   # 本地文件工具 + 联网搜索 + 统一工具调度入口
 │   └── harness/                 # 安全护栏（路径沙盒/防覆写/三档预算看门狗）+ 黑匣子留痕（含 budget）
 ├── tests/                       # 核心循环、CLI 与安全护栏单元测试（pytest）
-├── docs/                        # 架构对照文档（如 v0.1 vs DSH 工业样本对照）
+├── docs/                        # 图解架构/流程图文档（见 docs/README.md：01 架构总图 / 02 循环与异常分流 / 03 DSH 设计模式）
 ├── workspace/                   # 沙盒工作区（所有文件读写只允许在此目录内）
 ├── runs/                        # 统一黑匣子轨迹目录（每次运行自动生成 messages.json / trace_meta.json / answer.md）
 ├── .vscode/                     # VS Code 预置解释器与 F5 调试配置
