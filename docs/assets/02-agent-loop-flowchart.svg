@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="924" viewBox="0 0 1160 924" role="img" aria-label="run_agent_loop() 主循环三泳道工程流程图">
+  <defs>
+    <filter id="card-shadow" x="-4%" y="-6%" width="108%" height="116%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#475569"/>
+    </marker>
+    <marker id="arr-indigo" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#4F46E5"/>
+    </marker>
+    <marker id="arr-violet" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#7C3AED"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0D9488"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#D97706"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#DC2626"/>
+    </marker>
+    <marker id="arr-emerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#059669"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1160" height="924" rx="14" fill="#FFFFFF"/>
+  <rect x="0.75" y="0.75" width="1158.5" height="922.5" rx="13.5" fill="none" stroke="#CBD5E1" stroke-width="1.5"/>
+  <path d="M 14 1.5 H 1146 A 12.5 12.5 0 0 1 1158.5 14 V 74 H 1.5 V 14 A 12.5 12.5 0 0 1 14 1.5 Z" fill="#F8FAFC"/>
+  <line x1="1.5" y1="74" x2="1158.5" y2="74" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="32" y="20" width="96" height="26" rx="6" fill="#0F172A"/>
+  <text x="80.0" y="37" text-anchor="middle" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#F8FAFC">FIG 02-1</text>
+  <text x="142" y="38" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="18.5" font-weight="700" fill="#0F172A">run_agent_loop() 主循环三泳道工程流程图</text>
+  <text x="142" y="59" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#475569">严格分离「左：正常推理主干」「中：工具安检与软回传闭环」「右：硬熔断停机总线」与「底：finally 无条件落盘」</text>
+  <rect x="28" y="92" width="442" height="628" rx="10" fill="#FAFBFF" stroke="#4F46E5" stroke-opacity="0.45" stroke-width="1.2"/>
+  <text x="42" y="114" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="700" fill="#1E1B4B">泳道 1 · 正常决策主循环（Happy Path）</text>
+  <text x="456" y="114" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#3730A3">src/my_agent/loop.py</text>
+  <rect x="486" y="92" width="344" height="628" rx="10" fill="#F4FCFB" stroke="#0D9488" stroke-opacity="0.45" stroke-width="1.2"/>
+  <text x="500" y="114" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="700" fill="#134E4A">泳道 2 · 工具安检与软回传环</text>
+  <text x="816" y="114" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#115E59">循环继续 · 模型自愈</text>
+  <rect x="846" y="92" width="286" height="628" rx="10" fill="#FFF8F8" stroke="#DC2626" stroke-opacity="0.45" stroke-width="1.2"/>
+  <text x="860" y="114" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="700" fill="#7F1D1D">泳道 3 · 硬熔断停机总线</text>
+  <text x="1118" y="114" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#991B1B">立即中止 · 防止失控</text>
+  <rect x="28" y="762" width="1104" height="108" rx="10" fill="#F5F9FF" stroke="#2563EB" stroke-opacity="0.45" stroke-width="1.2"/>
+  <text x="42" y="784" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="700" fill="#1E3A8A">finally 兜底区</text>
+  <text x="1118" y="784" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#1E40AF">src/my_agent/harness/trace.py · completed / failed 均 100% 落盘</text>
+  <rect x="137.0" y="129.0" width="224" height="34" rx="17.0" fill="#4338CA" stroke="#1E1B4B" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="249.0" y="150.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF">开始：run_agent_loop(task)</text>
+  <rect x="109" y="184" width="280" height="50" rx="8" fill="#F8FAFC" stroke="#64748B" stroke-width="1.5" filter="url(#card-shadow)"/>
+  <path d="M 114 185 H 115 V 233 H 114 A 4 4 0 0 1 110 229 V 189 A 4 4 0 0 1 114 185 Z" fill="#334155"/>
+  <text x="251.0" y="206.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13.0" font-weight="700" fill="#0F172A">初始化账本与看门狗</text>
+  <text x="251.0" y="224.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="11.2" fill="#475569">ledger = [system, user] · BudgetGuard(limits)</text>
+  <polygon points="249.0,260.0 374.0,294 249.0,328.0 124.0,294" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.6" filter="url(#card-shadow)"/>
+  <text x="249.0" y="289.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#1E1B4B">consume_model_call()</text>
+  <text x="249.0" y="306.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="500" fill="#1E1B4B">模型轮数未达硬上限？</text>
+  <rect x="109" y="360" width="280" height="48" rx="8" fill="#F5F3FF" stroke="#7C3AED" stroke-width="1.5" stroke-dasharray="5 4" filter="url(#card-shadow)"/>
+  <path d="M 114 361 H 115 V 407 H 114 A 4 4 0 0 1 110 403 V 365 A 4 4 0 0 1 114 361 Z" fill="#6D28D9"/>
+  <text x="251.0" y="381.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13.0" font-weight="700" fill="#2E1065">project_messages(ledger)</text>
+  <text x="251.0" y="399.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="11.2" fill="#5B21B6">从账本派生只读请求视图 request_view</text>
+  <rect x="109" y="434" width="280" height="54" rx="8" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.5" filter="url(#card-shadow)"/>
+  <line x1="118" y1="435" x2="118" y2="487" stroke="#0D9488" stroke-width="1.3"/>
+  <line x1="380" y1="435" x2="380" y2="487" stroke="#0D9488" stroke-width="1.3"/>
+  <text x="249.0" y="458.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13.0" font-weight="700" fill="#134E4A">provider.complete(view, specs)</text>
+  <text x="249.0" y="476.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="11.2" fill="#115E59">直连模型 · 防 302 重定向 · 校验 finish_reason</text>
+  <rect x="109" y="514" width="280" height="44" rx="8" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5" filter="url(#card-shadow)"/>
+  <path d="M 114 515 H 115 V 557 H 114 A 4 4 0 0 1 110 553 V 519 A 4 4 0 0 1 114 515 Z" fill="#1D4ED8"/>
+  <text x="251.0" y="533.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13.0" font-weight="700" fill="#1E3A8A">ledger.append(assistant)</text>
+  <text x="251.0" y="551.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="11.2" fill="#1E40AF">把模型回复与 tool_calls 记入原始账本</text>
+  <polygon points="249.0,583.0 365.0,616 249.0,649.0 133.0,616" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.6" filter="url(#card-shadow)"/>
+  <text x="249.0" y="611.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#1E1B4B">reply.tool_calls</text>
+  <text x="249.0" y="628.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="500" fill="#1E1B4B">是否为空？（决定收尾）</text>
+  <rect x="72" y="672" width="168" height="38" rx="8" fill="#ECFDF5" stroke="#059669" stroke-width="1.5" filter="url(#card-shadow)"/>
+  <path d="M 77 673 H 78 V 709 H 77 A 4 4 0 0 1 73 705 V 677 A 4 4 0 0 1 77 673 Z" fill="#047857"/>
+  <text x="158.0" y="688.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13.0" font-weight="700" fill="#064E3B">校验正文非空</text>
+  <text x="158.0" y="706.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="11.2" fill="#065F46">status = &#x27;completed&#x27;</text>
+  <rect x="262" y="672" width="188" height="38" rx="8" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.5" filter="url(#card-shadow)"/>
+  <path d="M 267 673 H 268 V 709 H 267 A 4 4 0 0 1 263 705 V 677 A 4 4 0 0 1 267 673 Z" fill="#B91C1C"/>
+  <text x="358.0" y="688.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13.0" font-weight="700" fill="#7F1D1D">空正文异常</text>
+  <text x="358.0" y="706.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="11.2" fill="#991B1B">raise RuntimeError</text>
+  <path d="M 249.0 163.0 L 249.0 184.0" fill="none" stroke="#4F46E5" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-indigo)"/>
+  <path d="M 249.0 234.0 L 249.0 260.0" fill="none" stroke="#4F46E5" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-indigo)"/>
+  <path d="M 249.0 328.0 L 249.0 360.0" fill="none" stroke="#059669" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-emerald)"/>
+  <rect x="218.4" y="334.0" width="61.2" height="20" rx="10" fill="#FFFFFF" stroke="#059669" stroke-width="1"/>
+  <text x="249.0" y="347.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="600" fill="#064E3B">通过 (+1)</text>
+  <path d="M 249.0 408.0 L 249.0 434.0" fill="none" stroke="#4F46E5" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-indigo)"/>
+  <path d="M 249.0 488.0 L 249.0 514.0" fill="none" stroke="#059669" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-emerald)"/>
+  <rect x="200.2" y="491.0" width="97.6" height="20" rx="10" fill="#FFFFFF" stroke="#059669" stroke-width="1"/>
+  <text x="249.0" y="504.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="600" fill="#064E3B">正常 ModelReply</text>
+  <path d="M 249.0 558.0 L 249.0 583.0" fill="none" stroke="#4F46E5" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-indigo)"/>
+  <path d="M 196.0 636.0 L 163.0 636.0 Q 156.0 636.0 156.0 643.0 L 156.0 672.0" fill="none" stroke="#059669" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-emerald)"/>
+  <rect x="92.2" y="640.0" width="67.6" height="20" rx="10" fill="#FFFFFF" stroke="#059669" stroke-width="1"/>
+  <text x="126.0" y="653.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="600" fill="#064E3B">是（收尾）</text>
+  <path d="M 240.0 691.0 L 262.0 691.0" fill="none" stroke="#DC2626" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-red)"/>
+  <rect x="518" y="578" width="280" height="62" rx="8" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.5" filter="url(#card-shadow)"/>
+  <line x1="527" y1="579" x2="527" y2="639" stroke="#0D9488" stroke-width="1.3"/>
+  <line x1="789" y1="579" x2="789" y2="639" stroke="#0D9488" stroke-width="1.3"/>
+  <text x="658.0" y="597.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13.0" font-weight="700" fill="#134E4A">for call in reply.tool_calls</text>
+  <text x="658.0" y="615.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="11.2" fill="#115E59">逐个交由 ToolExecutor.execute(call, budget)</text>
+  <text x="658.0" y="633.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="11.2" fill="#115E59">白名单校验 · 路径沙盒 · 预算计量 · 异常脱敏</text>
+  <polygon points="658.0,435.0 776.0,468 658.0,501.0 540.0,468" fill="#FFFBEB" stroke="#D97706" stroke-width="1.6" filter="url(#card-shadow)"/>
+  <text x="658.0" y="463.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#78350F">工具执行是否触发</text>
+  <text x="658.0" y="480.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="500" fill="#78350F">总次数硬上限？</text>
+  <rect x="518" y="344" width="280" height="58" rx="8" fill="#FFFBEB" stroke="#D97706" stroke-width="1.5" filter="url(#card-shadow)"/>
+  <path d="M 523 345 H 524 V 401 H 523 A 4 4 0 0 1 519 397 V 349 A 4 4 0 0 1 523 345 Z" fill="#B45309"/>
+  <text x="660.0" y="361.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13.0" font-weight="700" fill="#78350F">ledger.append(tool)</text>
+  <text x="660.0" y="379.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="11.2" fill="#92400E">正常结果 {ok: true, data: ...}</text>
+  <text x="660.0" y="397.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="11.2" fill="#92400E">或软错误 {ok: false, error: ...}（循环继续）</text>
+  <path d="M 365.0 616.0 L 518.0 616.0" fill="none" stroke="#0D9488" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-teal)"/>
+  <rect x="402.9" y="606.0" width="78.3" height="20" rx="10" fill="#FFFFFF" stroke="#0D9488" stroke-width="1"/>
+  <text x="442.0" y="619.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="600" fill="#134E4A">否（调工具）</text>
+  <path d="M 658.0 578.0 L 658.0 501.0" fill="none" stroke="#0D9488" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-teal)"/>
+  <path d="M 658.0 435.0 L 658.0 402.0" fill="none" stroke="#D97706" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-amber)"/>
+  <rect x="622.8" y="408.0" width="70.5" height="20" rx="10" fill="#FFFFFF" stroke="#D97706" stroke-width="1"/>
+  <text x="658.0" y="421.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="600" fill="#78350F">否 / 软回传</text>
+  <path d="M 658.0 344.0 L 658.0 301.0 Q 658.0 294.0 651.0 294.0 L 374.0 294.0" fill="none" stroke="#4F46E5" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-indigo)"/>
+  <rect x="475.5" y="284.0" width="89.0" height="20" rx="10" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1"/>
+  <text x="520.0" y="297.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="600" fill="#1E1B4B">进入下一轮思考</text>
+  <line x1="890.0" y1="248" x2="890.0" y2="691" stroke="#DC2626" stroke-width="2.4" stroke-dasharray="6 3"/>
+  <rect x="856.2" y="228.0" width="67.6" height="20" rx="10" fill="#FFFFFF" stroke="#DC2626" stroke-width="1"/>
+  <text x="890.0" y="241.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="600" fill="#7F1D1D">硬熔断总线</text>
+  <path d="M 340.0 278.0 L 340.0 259.0 Q 340.0 252.0 347.0 252.0 L 890.0 252.0" fill="none" stroke="#DC2626" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-red)"/>
+  <rect x="548.5" y="242.0" width="112.9" height="20" rx="10" fill="#FFFFFF" stroke="#DC2626" stroke-width="1"/>
+  <text x="605.0" y="255.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="600" fill="#7F1D1D">超 max_model_calls</text>
+  <path d="M 389.0 461.0 L 445.0 461.0 Q 452.0 461.0 452.0 468.0 L 452.0 529.0 Q 452.0 536.0 459.0 536.0 L 890.0 536.0" fill="none" stroke="#DC2626" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-red)"/>
+  <rect x="578.8" y="526.0" width="172.3" height="20" rx="10" fill="#FFFFFF" stroke="#DC2626" stroke-width="1"/>
+  <text x="665.0" y="539.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="600" fill="#7F1D1D">LlmError（302 / 超时 / 截断）</text>
+  <path d="M 776.0 468.0 L 890.0 468.0" fill="none" stroke="#DC2626" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-red)"/>
+  <rect x="804.6" y="458.0" width="56.8" height="20" rx="10" fill="#FFFFFF" stroke="#DC2626" stroke-width="1"/>
+  <text x="833.0" y="471.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="600" fill="#7F1D1D">超总上限</text>
+  <path d="M 450.0 691.0 L 890.0 691.0" fill="none" stroke="#DC2626" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-red)"/>
+  <rect x="631.2" y="681.0" width="67.6" height="20" rx="10" fill="#FFFFFF" stroke="#DC2626" stroke-width="1"/>
+  <text x="665.0" y="694.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="600" fill="#7F1D1D">空正文硬错</text>
+  <rect x="924" y="560" width="188" height="92" rx="8" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.5" filter="url(#card-shadow)"/>
+  <path d="M 929 561 H 930 V 651 H 929 A 4 4 0 0 1 925 647 V 565 A 4 4 0 0 1 929 561 Z" fill="#B91C1C"/>
+  <text x="1020.0" y="585.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13.0" font-weight="700" fill="#7F1D1D">except Exception</text>
+  <text x="1020.0" y="603.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="11.2" fill="#991B1B">status = &#x27;failed&#x27;</text>
+  <text x="1020.0" y="621.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="11.2" fill="#991B1B">记录 error_text</text>
+  <text x="1020.0" y="639.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="11.2" fill="#991B1B">向上继续 raise</text>
+  <path d="M 890.0 606.0 L 924.0 606.0" fill="none" stroke="#DC2626" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-red)"/>
+  <rect x="260" y="796" width="366" height="58" rx="8" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5" filter="url(#card-shadow)"/>
+  <path d="M 265 797 H 266 V 853 H 265 A 4 4 0 0 1 261 849 V 801 A 4 4 0 0 1 265 797 Z" fill="#1D4ED8"/>
+  <text x="445.0" y="822.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="13.0" font-weight="700" fill="#1E3A8A">save_run_trace(runs_dir, ledger, budget, status)</text>
+  <text x="445.0" y="840.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="11.2" fill="#1E40AF">无论正常结束还是硬熔断，100% 落盘完整现场</text>
+  <path d="M 694 797 A 129.0 9 0 0 1 952 797 V 851 A 129.0 9 0 0 1 694 851 Z" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5" filter="url(#card-shadow)"/>
+  <ellipse cx="823.0" cy="797" rx="129.0" ry="9" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+  <text x="823.0" y="822.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="700" fill="#1E3A8A">runs/&lt;timestamp&gt;/</text>
+  <text x="823.0" y="838.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="10.8" fill="#1E40AF">messages.json · trace_meta.json</text>
+  <text x="823.0" y="854.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="10.8" fill="#1E40AF">answer.md（完整交付正文）</text>
+  <rect x="999.0" y="807.0" width="114" height="36" rx="18.0" fill="#334155" stroke="#0F172A" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <text x="1056.0" y="829.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF">结束返回</text>
+  <path d="M 156.0 710.0 L 156.0 818.0 Q 156.0 825.0 163.0 825.0 L 260.0 825.0" fill="none" stroke="#059669" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-emerald)"/>
+  <rect x="127.6" y="730.0" width="56.8" height="20" rx="10" fill="#FFFFFF" stroke="#059669" stroke-width="1"/>
+  <text x="156.0" y="743.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="600" fill="#064E3B">正常收尾</text>
+  <path d="M 1018.0 652.0 L 1018.0 733.0 Q 1018.0 740.0 1011.0 740.0 L 553.0 740.0 Q 546.0 740.0 546.0 747.0 L 546.0 796.0" fill="none" stroke="#DC2626" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-red)"/>
+  <rect x="745.2" y="730.0" width="99.7" height="20" rx="10" fill="#FFFFFF" stroke="#DC2626" stroke-width="1"/>
+  <text x="795.0" y="743.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="600" fill="#7F1D1D">异常穿透前先落盘</text>
+  <path d="M 626.0 825.0 L 694.0 825.0" fill="none" stroke="#2563EB" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-blue)"/>
+  <path d="M 952.0 825.0 L 999.0 825.0" fill="none" stroke="#475569" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr-slate)"/>
+  <line x1="24" y1="880" x2="1136" y2="880" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="32" y="904" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" fill="#64748B">图例：</text>
+  <rect x="76.0" y="893.0" width="18" height="14" rx="3" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.3"/>
+  <text x="102.0" y="904.0" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#475569">主循环步骤</text>
+  <polygon points="189.1,893.0 198.1,900.0 189.1,907.0 180.1,900.0" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.3"/>
+  <text x="206.1" y="904.0" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#475569">条件分支判断</text>
+  <rect x="295.42" y="893.0" width="18" height="14" rx="3" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.3"/>
+  <text x="321.42" y="904.0" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#475569">受守卫子过程</text>
+  <line x1="410.74" y1="900.0" x2="430.74" y2="900.0" stroke="#D97706" stroke-width="2" marker-end="url(#arr-amber)"/>
+  <text x="436.74" y="904.0" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#475569">软回传（继续循环）</text>
+  <line x1="559.72" y1="900.0" x2="579.72" y2="900.0" stroke="#DC2626" stroke-width="2" marker-end="url(#arr-red)"/>
+  <text x="585.72" y="904.0" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#475569">硬熔断（立即停机）</text>
+  <rect x="708.7" y="895.0" width="18" height="11" rx="2" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.2"/>
+  <ellipse cx="717.7" cy="895.0" rx="9" ry="3" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.2"/>
+  <text x="734.7" y="904.0" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#475569">黑匣子持久化</text>
+</svg>
